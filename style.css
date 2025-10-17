@@ -90,6 +90,13 @@ body {
     background: var(--white);
     padding: var(--spacing-xs);
     box-shadow: var(--shadow-md);
+    object-fit: contain;
+    border: 2px solid var(--white);
+    transition: transform var(--transition-fast);
+}
+
+.logo:hover {
+    transform: scale(1.05);
 }
 
 .header h1 {
@@ -482,6 +489,7 @@ blockquote {
     .logo {
         width: 50px;
         height: 50px;
+        padding: 4px;
     }
     
     .main-content {
@@ -512,6 +520,12 @@ blockquote {
     
     .header h1 {
         font-size: 1.2rem;
+    }
+    
+    .logo {
+        width: 40px;
+        height: 40px;
+        padding: 3px;
     }
     
     .logo-section {

@@ -1,0 +1,20 @@
+# Placeholder para logo de Yupii Delivery
+
+Este archivo es un placeholder para el logo de Yupii Delivery.
+
+## Instrucciones para reemplazar:
+
+1. Obtén el logo oficial de Yupii Delivery en formato PNG
+2. Asegúrate de que tenga buena resolución (recomendado: 200x200px o superior)
+3. Reemplaza este archivo con el logo real
+4. Mantén el nombre `logo.png` para que las referencias en el HTML funcionen correctamente
+
+## Especificaciones recomendadas:
+- **Formato**: PNG con transparencia
+- **Tamaño**: 200x200px (cuadrado)
+- **Calidad**: Alta resolución para pantallas retina
+- **Fondo**: Transparente o blanco
+- **Colores**: Que incluya los colores corporativos (#00AEEF, #185E8D)
+
+## Ubicación en el sitio:
+El logo aparece en el encabezado principal junto al título "Manual de Repartidores - Yupii Delivery".

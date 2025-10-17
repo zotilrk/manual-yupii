@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual de Repartidores - Yupii Delivery</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo-section">
+                <img src="assets/logo.png" alt="Yupii Delivery Logo" class="logo">
+                <h1>Manual de Repartidores - Yupii Delivery</h1>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Toggle (outside sidebar) -->
+    <div class="nav-toggle" id="navToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="sidebar" id="sidebar">
+        <ul class="nav-menu">
+            <li><a href="#bienvenida" class="nav-link active" data-section="bienvenida">🏠 Bienvenida</a></li>
+            <li><a href="#requisitos" class="nav-link" data-section="requisitos">📋 Requisitos</a></li>
+            <li><a href="#proceso-pedidos" class="nav-link" data-section="proceso-pedidos">📦 Proceso de pedidos</a></li>
+            <li><a href="#protocolos-entrega" class="nav-link" data-section="protocolos-entrega">🚚 Protocolos de entrega</a></li>
+            <li><a href="#seguridad" class="nav-link" data-section="seguridad">🛡️ Seguridad y mantenimiento</a></li>
+            <li><a href="#pagos" class="nav-link" data-section="pagos">💰 Pagos y comisiones</a></li>
+            <li><a href="#buenas-practicas" class="nav-link" data-section="buenas-practicas">⭐ Buenas prácticas</a></li>
+            <li><a href="#faq" class="nav-link" data-section="faq">❓ Preguntas frecuentes</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content" id="mainContent">
+        <!-- Bienvenida Section -->
+        <section id="bienvenida" class="content-section active">
+            <div class="section-card">
+                <h2>Bienvenida a Yupii Delivery</h2>
+                <div class="welcome-message">
+                    <h3>¡Bienvenido al equipo Yupii!</h3>
+                    <p>Formar parte de Yupii Delivery significa ser parte del movimiento que impulsa la economía local de Ciudad Hidalgo, Michoacán. Nuestra misión es conectar a los negocios locales con sus clientes, llevando productos de primera necesidad y servicios hasta la puerta de su hogar. Gracias a tu trabajo, cientos de personas pueden seguir comprando local y disfrutar de la comodidad de recibir todo sin salir de casa.</p>
+                </div>
+
+                <div class="mission-card">
+                    <h3>Nuestra misión:</h3>
+                    <blockquote>Ser el puente que conecta negocios y personas, haciendo que los productos locales lleguen de forma rápida, segura y confiable.</blockquote>
+                </div>
+
+                <div class="values-card">
+                    <h3>Nuestros valores:</h3>
+                    <ul class="values-list">
+                        <li>Honestidad</li>
+                        <li>Puntualidad</li>
+                        <li>Respeto</li>
+                        <li>Actitud de servicio</li>
+                        <li>Responsabilidad</li>
+                    </ul>
+                </div>
+
+                <div class="slogan-card">
+                    <h3>Nuestro lema:</h3>
+                    <blockquote>"Lo que se te antoje, yo pido en Yupii."</blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- Requisitos Section -->
+        <section id="requisitos" class="content-section">
+            <div class="section-card">
+                <h2>Requisitos para ser repartidor</h2>
+                
+                <div class="requirement-group">
+                    <h3>Documentos necesarios:</h3>
+                    <ul>
+                        <li>Copia de INE o identificación oficial.</li>
+                        <li>Comprobante de domicilio.</li>
+                        <li>En caso de menores de edad (mayores de 17 años), carta firmada del tutor con copia de INE.</li>
+                        <li>Licencia de manejo vigente (recomendada).</li>
+                    </ul>
+                </div>
+
+                <div class="requirement-group">
+                    <h3>Equipo y herramientas:</h3>
+                    <ul>
+                        <li>Motocicleta propia en buenas condiciones.</li>
+                        <li>Teléfono con WhatsApp activo.</li>
+                        <li>Casco (uso obligatorio).</li>
+                        <li>Mochila térmica proporcionada por Yupii.</li>
+                    </ul>
+                </div>
+
+                <div class="requirement-group">
+                    <h3>Presentación personal:</h3>
+                    <ul>
+                        <li>Mantener la moto limpia y cuidada.</li>
+                        <li>Portar ropa limpia y adecuada.</li>
+                        <li>Evitar el uso de audífonos o distracciones.</li>
+                    </ul>
+                </div>
+
+                <div class="requirement-group">
+                    <h3>Capacitación inicial:</h3>
+                    <ol>
+                        <li>Información general del trabajo vía WhatsApp o llamada.</li>
+                        <li>Capacitación presencial: flujo de pedidos, comunicación, stickers y manejo de incidencias.</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proceso de Pedidos Section -->
+        <section id="proceso-pedidos" class="content-section">
+            <div class="section-card">
+                <h2>Proceso de pedidos</h2>
+                <p>Los pedidos siguen un flujo ordenado para asegurar eficiencia y claridad.</p>
+
+                <div class="process-group">
+                    <h3>Asignación de pedidos</h3>
+                    <ul>
+                        <li>La <strong>recepción</strong> asigna los pedidos conforme los repartidores se conectan.</li>
+                        <li>No hay preferencia; todos reciben pedidos de manera equitativa.</li>
+                    </ul>
+                </div>
+
+                <div class="process-group">
+                    <h3>Estados del pedido</h3>
+                    <div class="mermaid-container">
+                        <div class="mermaid">
+graph LR
+    A[ENTERADO] --> B[RECOGIENDO_PEDIDO]
+    B --> C[EN_CAMINO_A_ENTREGAR]
+    C --> D[ENTREGADO]
+                        </div>
+                    </div>
+                </div>
+
+                <div class="process-group">
+                    <h3>Estados personales del repartidor</h3>
+                    <div class="mermaid-container">
+                        <div class="mermaid">
+graph TD
+    E[DISPONIBLE] -->|Puede recibir pedidos| F[Asignación]
+    G[NO_DISPONIBLE] -->|Fuera de servicio temporal| H[Sin pedidos]
+                        </div>
+                    </div>
+                </div>
+
+                <div class="process-group">
+                    <h3>Casos especiales</h3>
+                    <ul>
+                        <li>Si el cliente <strong>no contesta</strong> o la <strong>dirección es incorrecta</strong>, notifica a recepción.</li>
+                        <li>Si el pedido no se puede entregar por causas ajenas al repartidor, <strong>se paga completo</strong>.</li>
+                        <li>Si el pedido viene de un negocio asociado, <strong>se devuelve</strong> y el negocio paga el envío.</li>
+                    </ul>
+                    <p><strong>Tiempo recomendado:</strong> máximo <strong>15 minutos</strong> entre "EN CAMINO A ENTREGAR" y "ENTREGADO", siempre priorizando la seguridad.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Protocolos de Entrega Section -->
+        <section id="protocolos-entrega" class="content-section">
+            <div class="section-card">
+                <h2>Protocolos de entrega</h2>
+
+                <div class="protocol-group">
+                    <h3>Antes de salir del negocio:</h3>
+                    <ul>
+                        <li>Verifica que el pedido coincida con el ticket.</li>
+                        <li>Confirma dirección completa: calle, número, colonia y teléfono.</li>
+                    </ul>
+                </div>
+
+                <div class="protocol-group">
+                    <h3>Al llegar al cliente:</h3>
+                    <div class="greeting-box">
+                        <p>"Hola, buen día/tarde/noche, traigo un pedido de [nombre del establecimiento]."</p>
+                    </div>
+                </div>
+
+                <div class="protocol-group">
+                    <h3>Pagos:</h3>
+                    <ul>
+                        <li>El repartidor paga el pedido al recogerlo.</li>
+                        <li>Cobra al cliente el total del pedido más el costo del envío.</li>
+                    </ul>
+                </div>
+
+                <div class="protocol-group">
+                    <h3>Reclamos o quejas:</h3>
+                    <ul>
+                        <li>Si el pedido llega en mal estado, ofrece reposición y notifica a recepción.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seguridad Section -->
+        <section id="seguridad" class="content-section">
+            <div class="section-card">
+                <h2>Seguridad y mantenimiento</h2>
+
+                <div class="safety-group">
+                    <h3>Normas de seguridad:</h3>
+                    <ul>
+                        <li>Usa siempre casco.</li>
+                        <li>No rebasar por la derecha ni en avenidas.</li>
+                        <li>No llevar acompañantes.</li>
+                        <li>Evita el celular mientras conduces.</li>
+                    </ul>
+                </div>
+
+                <div class="safety-group">
+                    <h3>En caso de accidente:</h3>
+                    <div class="mermaid-container">
+                        <div class="mermaid">
+graph TD
+    A[Accidente o problema] --> B[Notifica a recepción]
+    B --> C[Recepción envía apoyo]
+    C --> D[Otro repartidor entrega el pedido]
+    D --> E[Se brinda atención médica]
+                        </div>
+                    </div>
+                </div>
+
+                <div class="safety-group">
+                    <h3>Mantenimiento:</h3>
+                    <ul>
+                        <li>Yupii otorga <strong>$250 semanales</strong> para reparaciones (hasta $1000 mensuales).</li>
+                        <li>Cada repartidor debe dar mantenimiento básico preventivo.</li>
+                    </ul>
+                </div>
+
+                <div class="safety-group">
+                    <h3>Seguro:</h3>
+                    <p>No existe aún seguro formal, pero se planea gestionar uno próximamente.</p>
+                </div>
+
+                <div class="safety-group">
+                    <h3>Checklist de mantenimiento semanal:</h3>
+                    <ul class="checklist">
+                        <li>✅ Revisión de llantas y frenos.</li>
+                        <li>✅ Luces y direccionales.</li>
+                        <li>✅ Aceite y nivel de gasolina.</li>
+                        <li>✅ Estado general de la mochila.</li>
+                        <li>✅ Casco limpio y sin daños.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pagos Section -->
+        <section id="pagos" class="content-section">
+            <div class="section-card">
+                <h2>Pagos y comisiones</h2>
+
+                <div class="payment-group">
+                    <h3>Estructura de pago:</h3>
+                    <ul>
+                        <li>70% del total semanal → repartidor.</li>
+                        <li>30% restante (menos $250 de reparaciones) → Yupii.</li>
+                    </ul>
+                </div>
+
+                <div class="payment-group">
+                    <h3>Flujo del pago semanal:</h3>
+                    <div class="mermaid-container">
+                        <div class="mermaid">
+graph LR
+    A[Pedidos completados] --> B[Cuenta semanal]
+    B --> C[Resumen enviado por administración]
+    C --> D[Depósito en cuenta Sin by Oxxo]
+                        </div>
+                    </div>
+                </div>
+
+                <div class="payment-group">
+                    <h3>Ejemplo:</h3>
+                    <div class="example-box">
+                        <pre>
+Diego del 02 al 08 de agosto 2025
+Pedidos: 115
+Total semanal: $4930
+Pago semanal: $3451
+Reparaciones: $250
+Total Yupii: $1229
+                        </pre>
+                    </div>
+                </div>
+
+                <div class="payment-group">
+                    <h3>Sanciones:</h3>
+                    <ul>
+                        <li>No conectarse en su horario.</li>
+                        <li>Rechazar pedidos.</li>
+                        <li>Entregar en mal estado.</li>
+                        <li>No entregar cuenta a tiempo.</li>
+                    </ul>
+                </div>
+
+                <div class="payment-group">
+                    <h3>Bonos (en planeación):</h3>
+                    <p>Entradas al cine, reconocimientos, incentivos especiales.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Buenas Prácticas Section -->
+        <section id="buenas-practicas" class="content-section">
+            <div class="section-card">
+                <h2>Buenas prácticas y comunicación</h2>
+
+                <div class="practice-group">
+                    <h3>Comunicación efectiva:</h3>
+                    <ul>
+                        <li>Mantén contacto constante con recepción.</li>
+                        <li>Usa mensajes claros y respetuosos.</li>
+                    </ul>
+                </div>
+
+                <div class="practice-group">
+                    <h3>Errores comunes a evitar:</h3>
+                    <ul>
+                        <li>Llegar tarde.</li>
+                        <li>No avisar cambios de estado.</li>
+                        <li>Entregar mal los pedidos.</li>
+                    </ul>
+                </div>
+
+                <div class="practice-group">
+                    <h3>Reconocimientos:</h3>
+                    <p>Cada mes se premiará al repartidor más puntual, eficiente y respetuoso.</p>
+                </div>
+
+                <div class="practice-group">
+                    <h3>Retroalimentación mensual:</h3>
+                    <blockquote>Se aplicará un formato donde cada repartidor podrá expresar sugerencias y recibir comentarios de desempeño.</blockquote>
+                </div>
+
+                <div class="practice-group">
+                    <h3>Flujo general de operación Yupii:</h3>
+                    <div class="mermaid-container">
+                        <div class="mermaid">
+graph LR
+    A[Cliente realiza pedido] --> B[Recepción registra pedido]
+    B --> C[Asignación de repartidor]
+    C --> D[Repartidor recoge en negocio]
+    D --> E[Entrega al cliente]
+    E --> F[Pago y cierre de pedido]
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="content-section">
+            <div class="section-card">
+                <h2>Preguntas frecuentes (FAQ)</h2>
+
+                <div class="faq-item">
+                    <h3>El negocio no tiene listo el pedido:</h3>
+                    <blockquote>Si no tienes otros pendientes, espera. Si los tienes, haz primero el otro pedido y avisa.</blockquote>
+                </div>
+
+                <div class="faq-item">
+                    <h3>El cliente cancela:</h3>
+                    <blockquote>Recepción gestiona el caso. No pierdes el pago si no fue tu culpa.</blockquote>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Falla la moto o celular:</h3>
+                    <blockquote>Notifica de inmediato. Otro repartidor cubrirá tu pedido.</blockquote>
+                </div>
+
+                <div class="faq-item">
+                    <h3>No puedo trabajar un día:</h3>
+                    <blockquote>Si no avisas, pierdes el apoyo de reparaciones semanal. Para fines de semana, avisa con 7 días de anticipación.</blockquote>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2025 Yupii Delivery. Todos los derechos reservados.</p>
+            <p class="footer-message">Cada entrega que realizas acerca a las personas de Ciudad Hidalgo a un consumo local más conectado y humano.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
